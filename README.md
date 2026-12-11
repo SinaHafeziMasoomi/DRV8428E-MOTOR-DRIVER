@@ -1,39 +1,39 @@
 # Custom DRV8428E Motor Driver Breakout Board
 
-> ✅ **Completed** — design finalized.
+> ✅ **Completed.** Design finalized.
 
-A custom breakout board for the **Texas Instruments DRV8428E** motor driver, developed for the **UNSW MTRN3100** course as a more modern, more robust replacement for the DRV8835-based driver.
+A custom breakout board for the **Texas Instruments DRV8428E** motor driver, developed for the **UNSW MTRN3100** course as a more modern and more robust replacement for the DRV8835 based driver.
 
 ---
 
 ## Overview
 
-The DRV8428E is a dual H-bridge motor driver capable of driving **one bipolar stepper motor**, **two bidirectional brushed-DC motors**, or **four unidirectional brushed-DC motors**. A standout feature is its **integrated current sensing** — no external sense resistors required — which simplifies the layout and reduces the component count.
+The DRV8428E is a dual H bridge motor driver capable of driving **one bipolar stepper motor**, **two bidirectional brushed DC motors**, or **four unidirectional brushed DC motors**. A standout feature is its **integrated current sensing**, requiring no external sense resistors, which simplifies the layout and reduces the component count.
 
-The device also uses TI's **Smart Tune** technology, which automatically adjusts the current decay mode every PWM cycle to minimize current ripple. This eliminates manual motor tuning and reduces audible motor noise.
+The device also uses TI's **Smart Tune** technology, which automatically adjusts the current decay mode every PWM cycle to minimize current ripple. This removes the need for manual motor tuning and reduces audible motor noise.
 
-This board was designed to replace the **DRV8835-based motor driver** used in the **UNSW MTRN3100 (Mechatronics)** course, upgrading to a newer driver chip and a more fault-tolerant design.
+This board was designed to replace the **DRV8835 based motor driver** used in the **UNSW MTRN3100 (Mechatronics)** course, upgrading to a newer driver chip and a more fault tolerant design.
 
 ## Design Improvement
 
 This board modernizes the course's motor driver in two key ways:
 
-- **Newer driver IC** — it uses the more capable DRV8428E in place of the older DRV8835, bringing integrated current sensing and Smart Tune decay control.
-- **Reverse-insertion protection** — the board is designed so that if it is plugged in the **wrong orientation**, it will **not burn out**. This directly addresses a common failure mode in the course, where incorrectly inserted drivers were destroyed.
+* **Newer driver IC.** It uses the more capable DRV8428E in place of the older DRV8835, bringing integrated current sensing and Smart Tune decay control.
+* **Reverse insertion protection.** The board is designed so that if it is plugged in the wrong orientation, it will **not burn out**. This directly addresses a common failure mode in the course, where incorrectly inserted drivers were destroyed.
 
 ## Key Features
 
-- ⚙️ **DRV8428E** dual H-bridge driver (bipolar stepper / brushed-DC)
-- 🔋 Supply voltage range: **4.2 V – 33 V**
-- ⚡ Output current: up to **1.7 A peak / 1 A full-scale / 0.7 A RMS** (PCB-dependent)
-- 🧩 **Integrated current sense** — no external sense resistors
-- 🎚️ **Smart Tune** decay control for low ripple and reduced noise
-- 🛡️ **Reverse-insertion protection** — survives being plugged in the wrong orientation
-- 🎛️ Simple **PH/EN** control interface
-- 🔁 Drop-in upgrade replacing the **DRV8835** used in UNSW MTRN3100
-- 🛡️ Built-in protection: UVLO, overcurrent (OCP), thermal shutdown (OTSD)
-- 💤 Low-power sleep mode
-- 📐 Designed in EasyEDA
+* ⚙️ **DRV8428E** dual H bridge driver (bipolar stepper and brushed DC)
+* 🔋 Supply voltage range: **4.2 V to 33 V**
+* ⚡ Output current: up to **1.7 A peak, 1 A full scale, 0.7 A RMS** (depending on PCB design)
+* 🧩 **Integrated current sense**, no external sense resistors
+* 🎚️ **Smart Tune** decay control for low ripple and reduced noise
+* 🛡️ **Reverse insertion protection**, survives being plugged in the wrong orientation
+* 🎛️ Simple **PH/EN** control interface
+* 🔁 Direct upgrade replacing the **DRV8835** used in UNSW MTRN3100
+* 🛡️ Built in protection: UVLO, overcurrent (OCP), thermal shutdown (OTSD)
+* 💤 Low power sleep mode
+* 📐 Designed in EasyEDA
 
 ## Schematic
 
@@ -57,12 +57,12 @@ This board modernizes the course's motor driver in two key ways:
 
 **Completed.** The design has been finalized:
 
-- [x] Schematic capture
-- [x] Component selection and current-set configuration
-- [x] Reverse-insertion protection design
-- [x] PCB layout
-- [x] Design review
-- [x] 3D render
+* [x] Schematic capture
+* [x] Component selection and current set configuration
+* [x] Reverse insertion protection design
+* [x] PCB layout
+* [x] Design review
+* [x] 3D render
 
 ## About
 
