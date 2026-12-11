@@ -2,7 +2,7 @@
 
 > ✅ **Completed** — design finalized.
 
-A custom breakout board for the **Texas Instruments DRV8428E** motor driver, designed to make this compact, integrated driver easy to use in prototyping, hobby, and portfolio projects.
+A custom breakout board for the **Texas Instruments DRV8428E** motor driver, developed for the **UNSW MTRN3100** course as a more modern, more robust replacement for the DRV8835-based driver.
 
 ---
 
@@ -12,7 +12,14 @@ The DRV8428E is a dual H-bridge motor driver capable of driving **one bipolar st
 
 The device also uses TI's **Smart Tune** technology, which automatically adjusts the current decay mode every PWM cycle to minimize current ripple. This eliminates manual motor tuning and reduces audible motor noise.
 
-This breakout board exposes the driver's control and output pins on a convenient, breadboard-friendly form factor, so it can be dropped straight into a microcontroller project (such as an ESP32 or Arduino).
+This board was designed to replace the **DRV8835-based motor driver** used in the **UNSW MTRN3100 (Mechatronics)** course, upgrading to a newer driver chip and a more fault-tolerant design.
+
+## Design Improvement
+
+This board modernizes the course's motor driver in two key ways:
+
+- **Newer driver IC** — it uses the more capable DRV8428E in place of the older DRV8835, bringing integrated current sensing and Smart Tune decay control.
+- **Reverse-insertion protection** — the board is designed so that if it is plugged in the **wrong orientation**, it will **not burn out**. This directly addresses a common failure mode in the course, where incorrectly inserted drivers were destroyed.
 
 ## Key Features
 
@@ -21,14 +28,16 @@ This breakout board exposes the driver's control and output pins on a convenient
 - ⚡ Output current: up to **1.7 A peak / 1 A full-scale / 0.7 A RMS** (PCB-dependent)
 - 🧩 **Integrated current sense** — no external sense resistors
 - 🎚️ **Smart Tune** decay control for low ripple and reduced noise
+- 🛡️ **Reverse-insertion protection** — survives being plugged in the wrong orientation
 - 🎛️ Simple **PH/EN** control interface
+- 🔁 Drop-in upgrade replacing the **DRV8835** used in UNSW MTRN3100
 - 🛡️ Built-in protection: UVLO, overcurrent (OCP), thermal shutdown (OTSD)
 - 💤 Low-power sleep mode
 - 📐 Designed in EasyEDA
 
 ## Schematic
 
-<!-- Add your schematic image here. Put the image file in a /docs folder in this repo,
+<!-- Add your schematic image here. Put the image file in the /docs folder in this repo,
      then update the path below to match the file name. -->
 
 ![Schematic](docs/schematic.png)
@@ -50,11 +59,12 @@ This breakout board exposes the driver's control and output pins on a convenient
 
 - [x] Schematic capture
 - [x] Component selection and current-set configuration
+- [x] Reverse-insertion protection design
 - [x] PCB layout
 - [x] Design review
 - [x] 3D render
 
 ## About
 
-Designed by **Sina Hafezi Masoomi** as part of my engineering portfolio.
+Designed by **Sina Hafezi Masoomi** as part of my engineering portfolio, for the UNSW MTRN3100 course.
 Feedback and suggestions are welcome!
