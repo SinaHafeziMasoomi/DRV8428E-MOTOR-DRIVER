@@ -2,7 +2,7 @@
 
 > ✅ **Completed.** Design finalized.
 
-A custom breakout board for the **Texas Instruments DRV8428E** motor driver, developed for the **UNSW MTRN3100** course as a more modern and more robust replacement for the DRV8835 based driver.
+A custom breakout board for the **Texas Instruments DRV8428E** motor driver, designed as a more modern and more robust replacement for the DRV8835 based driver. This board was produced as a course improvement task assigned by the lab technical officer for **UNSW MTRN3100**, completed after I had taken the course.
 
 ---
 
@@ -12,7 +12,7 @@ The DRV8428E is a dual H bridge motor driver capable of driving **one bipolar st
 
 The device also uses TI's **Smart Tune** technology, which automatically adjusts the current decay mode every PWM cycle to minimize current ripple. This removes the need for manual motor tuning and reduces audible motor noise.
 
-This board was designed to replace the **DRV8835 based motor driver** used in the **UNSW MTRN3100 (Mechatronics)** course, upgrading to a newer driver chip and a more fault tolerant design.
+This board was designed to replace the **DRV8835 based motor driver** used in the **UNSW MTRN3100 (Mechatronics)** course, upgrading to a newer driver chip and a more fault tolerant design. It was produced as part of a course improvement effort requested by the lab technical officer, carried out after I had completed the course myself.
 
 ## Design Improvement
 
@@ -66,5 +66,5 @@ This board modernizes the course's motor driver in two key ways:
 
 ## About
 
-Designed by **Sina Hafezi Masoomi** as part of my engineering portfolio, for the UNSW MTRN3100 course.
+Designed by **Sina Hafezi Masoomi** as part of my engineering portfolio. Created as a course improvement task assigned by the lab technical officer for UNSW MTRN3100, after I had completed the course.
 Feedback and suggestions are welcome!
