@@ -2,7 +2,7 @@
 
 > ✅ **Completed.** Design finalized.
 
-A custom breakout board for the **Texas Instruments DRV8428E** motor driver, designed as a more modern and more robust replacement for the DRV8835 based driver. This board was produced as a course improvement task assigned by the lab technical officer for **UNSW MTRN3100**, completed after I had taken the course.
+A custom breakout board for the **Texas Instruments DRV8428E** motor driver, designed as a more modern and more robust replacement for the DRV8835 based driver. This board was produced as a course improvement task assigned for **UNSW MTRN3100**, completed after I had taken the course.
 
 ---
 
